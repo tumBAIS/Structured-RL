@@ -2,7 +2,7 @@
 
 This folder contains the code for the paper
 
-> Heiko Hoppe, Léo Baty, Louis Bouvier, Axel Parmentier, Maximilian Schiffer (2025). Structured Reinforcement Learning for Combinatorial Decision-Making. 39th Conference on Neural Information Processing Systems (NeurIPS 2025). https://openreview.net/pdf?id=GS9o7u5njS.
+> Heiko Hoppe, Léo Baty, Louis Bouvier, Axel Parmentier, Maximilian Schiffer (2025). Structured Reinforcement Learning for Combinatorial Decision-Making. 39th Conference on Neural Information Processing Systems (NeurIPS 2025). https://papers.nips.cc/paper_files/paper/2025/hash/fe100e5e7bca984803f0e4c6e94a6a88-Abstract-Conference.html.
 
 The code implements COaML-pipelines trained using Structured Reinforcement Learning (SRL), Structured Imitation Learning (SIL), and Proximal Policy Optimization (PPO) for six industrial problem settings using Julia 1.11.5.
 
